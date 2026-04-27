@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gowun+Batang:wght@400;700&family=JetBrains+Mono:italic,wght@0,400;0,500;1,400&display=swap');
+
+@theme {
+  --font-serif: "Gowun Batang", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer utilities {
+  .bg-natural-grid {
+    background-image: radial-gradient(#e5e7eb 0.5px, transparent 0.5px);
+    background-size: 24px 24px;
+  }
+}
